@@ -1,0 +1,44 @@
+---
+title: "My R Markdown Primer"
+author: "John Richard"
+date: "2025-11-12"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+
+```
+
+## Introduction
+R markdwon is a authoring framework gives us the ability as users to combine text, code, and output all into one single document. It supports reproducible research by integrating narrative explanation, R code, and Results all together. The fina document can be compiled into HTML, PDF, or a Word Document making it a diverse tool for data analysis along with reporting.
+
+
+```{r cars}
+
+library(datasets)
+
+head(mtcars)
+
+```
+
+## Markdown and Math
+
+One of the pros of using R Markdwon is that it supports mathematical notation using LaTex syntax. For example, an inline equation like $\alpha + \beta = \gamma$ can be written directly in the text. 
+
+a displayed centered equation looks like this:
+$$
+E = mc^2
+$$
+
+```{R Code Chunks, echo=FALSE}
+
+plot(mtcars$hp, mtcars$mpg,
+     main = "Horsepower vs. MPG",
+     xlab = "Miles per Gallon",
+     col = "blue", pch = 19)
+
+```
+
+## Reflection
+Using R Markdown was a familiar experience but I don't use very often compared to writing plain reports. I found it extremely helpful to keep my R code and explanations all in one place, which made it easier to reproduce results and make updates. The ability to include math expressions and plots simultaneosly improved both readability as well as professionalism. At first, I struggled with chunk formatting and knitting errors, but after understanding the chunk options along with the paths, the workflow became much smoother. 
